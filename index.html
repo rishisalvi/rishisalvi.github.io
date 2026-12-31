@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Rishi Salvi</title>
+<link rel="canonical" href="https://rishisalvi.github.io/portfolio/">
+<script>
+  // Old addresses keep their path; an unknown /portfolio/ page goes to the homepage, so this never loops.
+  const path = location.pathname.replace(/\.pdf\/$/, '.pdf');
+  if (!path.startsWith('/portfolio/')) location.replace('/portfolio' + path + location.search + location.hash);
+  else if (path !== '/portfolio/') location.replace('/portfolio/');
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/portfolio/"></noscript>
+<a href="/portfolio/">Rishi Salvi's site has moved here</a>
+</html>
